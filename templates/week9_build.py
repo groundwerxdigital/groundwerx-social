@@ -25,7 +25,7 @@ rows = "".join(f"""<div style="display:flex;align-items:baseline;gap:30px;paddin
 <div class=mo style="font-size:24px;color:#8d8676;width:130px;flex:none">{t}</div>
 <div style="font:500 31px In;color:#E8E2D3;flex:1">{n}</div>
 <div style="font:{'700' if hi else '500'} 27px In;color:{'#D9BF72' if hi else '#8d8676'}">{s}</div></div>""" for t, n, s, hi in calls)
-POSTS["p1_bignumber_three_calls.jpg"] = page(f"""
+POSTS["p1_bignumber_three_calls_v2.jpg"] = page(f"""
 <div style="position:absolute;inset:0;background:radial-gradient(ellipse 900px 700px at 85% -10%,rgba(186,153,65,.14),transparent 60%)"></div>
 <div style="position:absolute;inset:36px;border:1.5px solid rgba(186,153,65,.35)"></div>
 <div style="position:absolute;left:96px;right:96px;top:110px">
@@ -35,7 +35,7 @@ POSTS["p1_bignumber_three_calls.jpg"] = page(f"""
 <div style="font:700 84px/1 CG;color:var(--paper);padding-bottom:8px">companies called.<br><i style="color:var(--gold2)">one cold house.</i></div></div>
 <div style="font:400 31px/1.5 In;color:#a8a293;margin-top:110px">the furnace quit overnight. nobody leaves a voicemail and waits. they call down the list.</div>
 <div style="margin-top:34px">{rows}<div style="border-top:1.5px solid rgba(186,153,65,.35)"></div></div>
-<div style="font:400 31px/1.5 In;color:#CFC9BA;margin-top:44px">guess who they're talking to.<br><b style="color:var(--paper)">missed-call text-back means they hear from you, even when you're under a house.</b></div>
+<div style="font:400 31px/1.5 In;color:#CFC9BA;margin-top:44px">guess who they're talking to.<br><b style="color:var(--paper)">when you can't pick up, missed-call text-back texts them back within a minute, so you're still in the running.</b></div>
 </div>""", "#0B0B0B", "dark", "example calls")
 
 # ---------- Tue Dec 1 · Quick wins · look 2 WORK ORDER: year-end Google profile tune-up ----------
@@ -116,32 +116,40 @@ def bslide(kicker, body, foot, tag="example texts"):
 <div style="position:absolute;left:70px;right:70px;top:870px">{foot}</div>""", "#141310", "dark", tag)
 SER = lambda a, b: f'<div style="font:700 72px/1 CG;color:var(--paper)">{a}<br><i style="color:var(--gold2)">{b}</i></div>'
 SMALL = lambda t: f'<div style="font:400 28px/1.45 In;color:#a8a293;margin-top:22px">{t}</div>'
-LINK = '<span style="text-decoration:underline">[your review link]</span>'
+ASK = "Thanks for having us out today. If you have a moment, would you please leave us a quick review?"
+URL = '<span style="text-decoration:underline">www.example.com/reviews</span>'
+ASKL = f"{ASK} {URL}"
 
-POSTS["p5_bubbles_1.jpg"] = bslide("QUICK WIN &middot; REVIEWS", f"""
-{bub("Thanks for having us out today! If you've got a sec, would you leave us a quick review?", True, 230, "sent right after the job")}
-{bub("Happy to! Where do I go?", False, 560)}""",
+POSTS["p5_bubbles_1_v2.jpg"] = bslide("QUICK WIN &middot; REVIEWS", f"""
+{bub(ASKL, True, 200, "sent right after the job")}
+{bub("Sure, happy to!", False, 590)}""",
     SER("how to ask for a review", "without it being weird.") + SMALL("3 habits. swipe &rarr;"))
 
-POSTS["p5_bubbles_2.jpg"] = bslide("01 &middot; TIMING", f"""
+POSTS["p5_bubbles_2_v2.jpg"] = bslide("01 &middot; TIMING", f"""
 <div style="position:absolute;left:0;right:0;top:170px;text-align:center;font:500 20px In;color:#8d8676">Job finished &middot; 3:12 PM</div>
-{bub("Thanks for having us out today, Dave! If you've got a sec, a quick review helps us a ton.", True, 230, "sent 3:20 PM &middot; still in the driveway")}""",
+{bub(ASKL, True, 230, "sent 3:20 PM &middot; still in the driveway")}""",
     SER("ask the same day.", "not three weeks later.") + SMALL("the job is fresh, they're happy the leak stopped, and their phone's already in their hand."))
 
-POSTS["p5_bubbles_3.jpg"] = bslide("02 &middot; ONE TAP", f"""
-{bub("Happy to! Where do I go?", False, 200)}
-{bub(f"Right here, takes a minute: {LINK}", True, 400, "the link goes straight to your review box")}""",
+POSTS["p5_bubbles_3_v2.jpg"] = bslide("02 &middot; ONE TAP", f"""
+{bub(ASK + ' <span style="text-decoration:underline;background:#0B0B0B;color:#D9BF72;padding:2px 8px;border-radius:6px">www.example.com/reviews</span>', True, 200, "")}
+<div style="position:absolute;right:120px;top:500px;font:600 26px In;color:#D9BF72;text-align:right">&uarr; the link opens your review page.<br><span style="color:#a8a293;font-weight:500">one tap and they're there.</span></div>""",
     SER("send the link.", "don't make them hunt.") + SMALL("&ldquo;look us up on google&rdquo; is homework. one tap isn't."))
 
-POSTS["p5_bubbles_4.jpg"] = bslide("03 &middot; EVERY CUSTOMER", f"""
-{bub("Thanks for having us out today! Mind leaving a quick review?", True, 160, "job #1")}
-{bub("Thanks for having us out today! Mind leaving a quick review?", True, 390, "job #2")}
-{bub("Thanks for having us out today! Mind leaving a quick review?", True, 620, "job #3")}""",
-    SER("ask everyone.", "not just the happy ones.") + SMALL("picking only the customers you think loved it goes against google's review rules. ask every one."))
+def jobbub(label, side, top):
+    pos = "right:70px;text-align:right;" if side == "r" else "left:70px;"
+    rad = "border-bottom-right-radius:12px" if side == "r" else "border-bottom-left-radius:12px"
+    return f"""<div style="position:absolute;{pos}top:{top}px;width:720px">
+<div style="font:700 30px Os;letter-spacing:.12em;color:#D9BF72;text-transform:uppercase;margin-bottom:12px">{label}</div>
+<div style="background:#D9BF72;color:#0B0B0B;border-radius:40px;{rad};padding:24px 32px;font:500 29px/1.32 In;text-align:left">{ASKL}</div></div>"""
+POSTS["p5_bubbles_4_v2.jpg"] = bslide("03 &middot; EVERY CUSTOMER", f"""
+{jobbub("job 1 &middot; the Smiths", "r", 130)}
+{jobbub("job 2 &middot; Dave", "l", 360)}
+{jobbub("job 3 &middot; Maria", "r", 590)}""",
+    SER("ask everyone.", "not just the happy ones.") + SMALL("picking only the customers you think loved it goes against google's review rules."))
 
-POSTS["p5_bubbles_5.jpg"] = bslide("OR LET IT RUN ON ITS OWN", f"""
+POSTS["p5_bubbles_5_v2.jpg"] = bslide("OR LET IT RUN ON ITS OWN", f"""
 <div style="position:absolute;left:0;right:0;top:170px;text-align:center;font:500 20px In;color:#8d8676">Job marked done &middot; 4:41 PM</div>
-{bub(f"Thanks for choosing Example Roofing! Mind leaving us a quick review? {LINK}", True, 230, "sent automatically &middot; after every finished job")}""",
+{bub(ASKL, True, 230, "sent automatically &middot; after every finished job")}""",
     SER("remembering is the hard part.", "that's where we come in.") + SMALL("send us a message and we&rsquo;ll get review requests going out for you."))
 
 async def main():
