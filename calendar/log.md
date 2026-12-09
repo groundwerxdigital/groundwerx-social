@@ -55,6 +55,11 @@ Owner = who ran it (Tyler or Cade). Check this and Metricool before planning so 
 | Wed Dec 9 | Quick wins | blueprint carousel (6) (look 5) | who has the keys? domain, website, Google profile (owner vs manager), Facebook page in your name | images/2026-12-w2/p3_blueprint_1-6.jpg | Tyler | scheduled 12:10pm (FB + IG); GBP text version scheduled 12:30pm |
 | Thu Dec 10 | Behind GroundWerx | 3D iPhone Messages (look 11, iphone3d), gold | need something changed? you talk to one of us: no tickets, no account manager (example texts) | images/2026-12-w2/p4_iphone_one_of_us.jpg | Tyler | scheduled 10:40am (FB + IG) |
 | Fri Dec 11 | From Tyler | quote card, dark (classic) | "the best work you did this year is your best marketing. most of it never made it online." | images/2026-12-w2/p5_quote_tyler_dark.jpg | Tyler | scheduled 11:45am (FB + IG) |
+| Mon Dec 14 | Money you're losing | laptop on a table (look 12, example site) | someone asked for a quote: who got the email? (website form goes to an old inbox / someone who left) | images/2026-12-w3/p1_laptop_quote_form.jpg | Tyler | scheduled 10:10am (FB + IG) |
+| Tue Dec 15 | Quick wins | giant search bar carousel (4) (look 8) | they add the town: service areas on your Google profile + name the towns on your website (example search/business) | images/2026-12-w3/p2_search_town_1-4.jpg | Tyler | scheduled 12:05pm (FB + IG); GBP text version scheduled 12:25pm |
+| Wed Dec 16 | Behind GroundWerx | work order (look 2) | monthly work order: everything we handle; your part: run the jobs | images/2026-12-w3/p3_workorder_your_part.jpg | Tyler | scheduled 4:40pm (FB + IG); GBP text version scheduled 5:00pm |
+| Thu Dec 17 | Money you're losing | dark editorial (classic) | "the mailbox is full": they call the next number; missed-call text-back | images/2026-12-w3/p4_editorial_mailbox_full.jpg | Tyler | scheduled 10:40am (FB + IG) |
+| Fri Dec 18 | Offers | tear-off flyer (look 9) | ready for spring? free online presence review | images/2026-12-w3/p5_flyer_spring_review.jpg | Tyler | scheduled 11:50am (FB + IG) |
 
 Nov 12 (per Tyler): the "Free 15-minute call" sign-off was swapped for "Tyler and Cade · (952) 333-8122 · groundwerxdigital.com" on every Nov 16-20 caption, and "free 15-minute consultation" was removed from both GBP texts.
 
