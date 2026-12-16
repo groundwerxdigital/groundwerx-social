@@ -60,6 +60,11 @@ Owner = who ran it (Tyler or Cade). Check this and Metricool before planning so 
 | Wed Dec 16 | Behind GroundWerx | work order (look 2) | monthly work order: everything we handle; your part: run the jobs | images/2026-12-w3/p3_workorder_your_part.jpg | Tyler | scheduled 4:40pm (FB + IG); GBP text version scheduled 5:00pm |
 | Thu Dec 17 | Money you're losing | dark editorial (classic) | "the mailbox is full": they call the next number; missed-call text-back | images/2026-12-w3/p4_editorial_mailbox_full.jpg | Tyler | scheduled 10:40am (FB + IG) |
 | Fri Dec 18 | Offers | tear-off flyer (look 9) | ready for spring? free online presence review | images/2026-12-w3/p5_flyer_spring_review.jpg | Tyler | scheduled 11:50am (FB + IG) |
+| Mon Dec 21 | Money you're losing | split poster (look 6) | your newest review: 11 months ago (example); review request after every job | images/2026-12-w4/p1_split_newest_review.jpg | Tyler | scheduled 10:15am (FB + IG); GBP text version scheduled 10:35am |
+| Tue Dec 22 | Quick wins | giant-number carousel (5), cream (classic) | 3 numbers to know from 2026: calls, booked jobs, reviews earned; our monthly report | images/2026-12-w4/p2_numbers_1-5.jpg | Tyler | scheduled 12:10pm (FB + IG) |
+| Wed Dec 23 | Quick wins | blueprint (look 5) | show them who's coming: real photo of you + crew on website and Google profile, not stock | images/2026-12-w4/p3_blueprint_whos_coming.jpg | Tyler | scheduled 4:35pm (FB + IG); GBP text version scheduled 4:55pm |
+| Thu Dec 24 | Behind GroundWerx | receipt (look 3), gift receipt on gold | Christmas Eve: on your list for 2027? what we handle, 0 dashboards/homework, month to month | images/2026-12-w4/p4_receipt_gift.jpg | Tyler | scheduled 10:35am (FB + IG) |
+| Fri Dec 25 | Behind GroundWerx | text only | Merry Christmas: thanks to contractors on call and to our clients | none | Tyler | scheduled 11:20am (FB only) |
 
 Nov 12 (per Tyler): the "Free 15-minute call" sign-off was swapped for "Tyler and Cade · (952) 333-8122 · groundwerxdigital.com" on every Nov 16-20 caption, and "free 15-minute consultation" was removed from both GBP texts.
 
