@@ -27,6 +27,17 @@ def price(v, sz, c, hat_w=None, hat_dx=-38, hat_dy=None, rot=-16):
     hy = hat_dy if hat_dy is not None else -int(sz * .42)
     return f'<span style="position:relative;display:inline-block"><span class=h style="font-size:{sz}px;color:{c};line-height:.82">${v}</span><span style="position:absolute;left:{hat_dx}px;top:{hy}px">{hat(0, 0, hw, rot)}</span></span>'
 
+def bros(x=600, w=480):
+    h = int(w * 1000 / 993)
+    return f'<img src="{A("brothers_hats_cut.png")}" style="position:absolute;left:{x}px;top:{1350-h}px;width:{w}px;filter:drop-shadow(0 20px 30px rgba(0,0,0,.35))"><div style="position:absolute;left:{x-40}px;width:{w+80}px;top:1290px;height:60px;background:linear-gradient(rgba(15,42,31,0),{PINE2})"></div>'
+def baubles(items):
+    out = ""
+    for x, ln, r, c in items:
+        out += f'<div style="position:absolute;left:{x}px;top:0;width:2px;height:{ln}px;background:rgba(246,240,227,.5)"></div>'
+        out += f'<svg style="position:absolute;left:{x-r}px;top:{ln-6}px;filter:drop-shadow(0 12px 16px rgba(0,0,0,.35))" width="{2*r}" height="{2*r+14}" viewBox="0 0 {2*r} {2*r+14}"><rect x="{r-9}" y="0" width="18" height="14" rx="3" fill="{GOLD}"/><circle cx="{r}" cy="{r+12}" r="{r}" fill="{c}"/><ellipse cx="{r*0.65}" cy="{r*0.8+12}" rx="{r*0.22}" ry="{r*0.34}" fill="#fff" opacity=".35"/><path d="M{r*0.25} {r+12} Q {r} {r*1.35+12} {r*1.75} {r+12}" stroke="{GOLD2}" stroke-width="4" fill="none" opacity=".8"/></svg>'
+    return out
+def foot_narrow(c=CREAM, c2=GOLD2, cta=CODE, w=500):
+    return f'<div style="position:absolute;left:80px;width:{w}px;bottom:150px"><div style="font:600 28px/1.35 In;color:{c}">{cta}</div><div style="font:700 28px In;color:{c2};margin-top:12px">&rarr; groundwerxdigital.com/<br>learn-more</div></div>'
 P = {}
 
 # ===================== THIS WEEK (Christmas) =====================
@@ -37,10 +48,10 @@ P["d1_mon_website_450.jpg"] = pg(f"""{SNOWC}{lights(0)}
 <div class=serif style="font-size:96px;color:{CREAM};margin-top:24px">a professional website for</div>
 <div style="display:flex;align-items:flex-end;gap:16px;margin-top:60px">{price(450, 176, GOLD2)}<span style="font:600 28px In;color:#cfdcd3;margin-bottom:8px">upfront</span></div>
 <div style="display:flex;align-items:center;gap:16px;margin-top:22px">{was(650, 46)}{badge("save $200 &middot; over 30% off")}</div></div>
-{img("santa.png", 650, 380, 360)}
-<div style="position:absolute;left:80px;width:540px;top:780px;font:600 31px/1.4 In;color:{CREAM}">then $97/month for hosting, maintenance and support. no long-term contract.</div>
-<div style="position:absolute;left:80px;width:540px;top:935px;font:500 28px/1.45 In;color:#cfdcd3">look as good online as you do in person. ends {DEAL_END}.</div>
-{foot()}""", PINE_BG)
+{baubles([(720, 190, 46, RED), (840, 300, 58, GOLD), (960, 160, 40, "#3f8f5c")])}{bros(590, 490)}
+<div style="position:absolute;left:80px;width:500px;top:780px;font:600 31px/1.4 In;color:{CREAM}">then $97/month for hosting, maintenance and support. no long-term contract.</div>
+<div style="position:absolute;left:80px;width:500px;top:920px;font:500 28px/1.45 In;color:#cfdcd3">look as good online as you do in person. ends {DEAL_END}.</div>
+{foot_narrow()}""", PINE_BG)
 
 # Tue Dec 22: Full Service $550, elves with the gift
 orn = lambda t, s, c: f'<div style="display:flex;align-items:flex-start;gap:20px;margin-bottom:18px"><svg width="46" height="54" viewBox="0 0 54 62" style="flex:none"><rect x="20" y="0" width="14" height="10" rx="2" fill="{GOLD}"/><circle cx="27" cy="35" r="24" fill="{c}"/><ellipse cx="19" cy="27" rx="6" ry="9" fill="#fff" opacity=".35"/></svg><div><div style="font:700 32px In;letter-spacing:-.01em;color:#1d1d1d">{t}</div><div style="font:400 24px In;color:#555;margin-top:2px">{s}</div></div></div>'
@@ -115,17 +126,29 @@ P["d3_wed_compare_4.jpg"] = pg(f"""{SNOWC}{lights(0)}{cnt(4)}
 <div style="font:500 27px In;color:#444;margin-top:6px">that&rsquo;s $1,092 a year, over 23% off buying them separately.</div></div>""", PINE_BG)
 
 P["d3_wed_compare_5.jpg"] = pg(f"""{SNOWC}{lights(0)}{cnt(5)}
-<div style="position:absolute;left:80px;width:540px;top:150px">
+<div style="position:absolute;left:80px;width:480px;top:150px">
 <div class=lab style="color:{GOLD2}">only until {DEAL_END}</div>
 <div class=serif style="font-size:108px;color:{CREAM};margin-top:20px">ready to<br>claim<br>yours?</div>
 <div style="font:600 32px/1.45 In;color:#fff;margin-top:34px">send us a message for your holiday discount code.</div>
 <div style="font:500 26px/1.45 In;color:#cfdcd3;margin-top:18px">not sure which one fits? ask. you&rsquo;ll talk to Tyler or Cade.</div></div>
-{img("santa.png", 640, 330, 380)}
-<div style="position:absolute;left:80px;right:80px;top:880px;display:flex;gap:16px;flex-wrap:wrap">{badge("website $450 <s>$650</s> upfront", GOLD2, PINE, 25)}{badge("full service $550 <s>$800</s> upfront", GOLD2, PINE, 25)}</div>
-<div style="position:absolute;left:80px;right:80px;bottom:150px"><div style="font:600 28px In;color:{CREAM}">all the details:</div>{arrow_url()}</div>""", PINE_BG)
+{baubles([(700, 150, 36, CREAM), (800, 200, 44, GOLD), (900, 290, 56, RED)])}{bros(560, 520)}
+<div style="position:absolute;left:80px;width:470px;top:740px;display:flex;flex-direction:column;align-items:flex-start;gap:14px">{badge("website $450 <s>$650</s> upfront", GOLD2, PINE, 24)}{badge("full service $550 <s>$800</s> upfront", GOLD2, PINE, 24)}</div>
+{foot_narrow(cta="all the details:", w=470)}""", PINE_BG)
 
 # Thu Dec 24: note from the brothers (v2 + elves peeking)
-P["d4_thu_note_brothers.jpg"] = V2["d4_thu_note_brothers.jpg"]
+P["d4_thu_note_brothers.jpg"] = pg(f"""{SNOWC}
+<div style="position:absolute;left:90px;right:90px;top:400px;bottom:170px;background:{CREAM};border-radius:10px;transform:rotate(-1.2deg);box-shadow:0 30px 60px rgba(0,0,0,.4);padding:280px 64px 0">
+<div style="position:absolute;left:22px;right:22px;top:22px;bottom:22px;border:2px solid {GOLD};border-radius:6px"></div>
+<div class=lab style="color:{RED}">a note from the brothers</div>
+<div class=hand style="font-size:38px;line-height:1.2;color:#2a2a2a;margin-top:14px">To every business owner who trusted two brothers with their website this year: thank you. It means more than you know. And if a new website is on your list for 2027, we&rsquo;re paying it forward with over 30% off both packages through {DEAL_END}.</div>
+<div class=hand style="font-size:50px;color:{RED};margin-top:6px">&ndash; Tyler &amp; Cade</div>
+<div style="position:absolute;left:64px;right:64px;bottom:40px;display:flex;gap:12px;flex-wrap:wrap;align-items:center">{badge("website $450 <s>$650</s>", RED, "#fff", 21)}{badge("full service $550 <s>$800</s>", PINE, "#fff", 21)}<span style="font:600 22px In;color:{PINE}">message us for the code</span></div></div>
+<div style="position:absolute;left:300px;top:70px;width:480px;background:#fff;padding:20px 20px 70px;transform:rotate(3deg);box-shadow:0 24px 50px rgba(0,0,0,.45)">
+<div style="width:440px;height:440px;background:url({A("brothers_hats_photo.jpg")}) center 30%/cover"></div>
+<div class=hand style="position:absolute;left:0;right:0;bottom:14px;text-align:center;font-size:40px;color:#2a2a2a">merry christmas eve!</div></div>
+<div style="position:absolute;left:470px;top:50px;width:140px;height:44px;background:rgba(230,204,133,.75);transform:rotate(-4deg)"></div>
+<div style="position:absolute;right:80px;bottom:80px;font:600 24px In;color:{GOLD2}">details: groundwerxdigital.com/learn-more</div>""",
+f"radial-gradient(ellipse 900px 800px at 50% 30%,#b8323c,{RED} 50%,#7d1a22)")
 # Fri Dec 25: Merry Christmas card + elves
 P["d5_fri_merry_christmas.jpg"] = pg(f"""{SNOWC}{flake(470, 150, 140, .9, GOLD2)}{lights(0)}
 <div style="position:absolute;left:0;right:0;top:330px;text-align:center">
