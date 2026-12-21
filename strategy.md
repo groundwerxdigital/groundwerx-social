@@ -28,7 +28,7 @@ Tyler's Claude and Cade's Claude both follow it. Change the strategy here, not i
 **Website Package: $650 upfront + $97/month.** Includes: custom, professionally designed website; mobile-friendly design; website hosting and maintenance; ongoing website support.
 Positioning: an affordable, professional website that makes your business look as good online as it is in person. For businesses that need a better website.
 
-**Full Service Package: $795 upfront + $297/month.** Everything in the Website Package, plus:
+**Full Service Package: $800 upfront + $297/month.** (Changed from $795 by Tyler, Dec 21.) Everything in the Website Package, plus:
 - Missed Call Text Back: automatically respond to missed calls and help recover potential customers.
 - Review Automation: help generate more customer reviews and build your online reputation.
 - Google Business Profile Optimization: improve local search visibility and make it easier for customers to find you.
@@ -36,7 +36,7 @@ Positioning: a complete online presence that helps local businesses get found, b
 
 **Individual monthly prices:** website hosting & maintenance $97, missed call text back $97, review automation $97, Google Business Profile optimization $97 = $388/month if bought separately. Full Service Package = $297/month.
 
-**Key selling points (all verified math):** only $145 more upfront for Full Service than the Website Package; save $91/month by bundling all four; $1,092/year saved compared to buying each service separately; over 23% monthly savings (23.5%); no long-term contracts; work directly with the owners (Tyler and Cade).
+**Key selling points (all verified math):** only $150 more upfront for Full Service than the Website Package; save $91/month by bundling all four; $1,092/year saved compared to buying each service separately; over 23% monthly savings (23.5%); no long-term contracts; work directly with the owners (Tyler and Cade).
 
 **Marketing rules:** present the Full Service Package as the best overall value. Lead with customer benefits, not technical features. ALWAYS separate one-time upfront costs from recurring monthly payments (never show a price without saying which it is, and always show the monthly fee next to the upfront price). Authentic, straightforward, professional. Audience: contractors, small businesses, local service businesses. No exaggerated promises, guaranteed results or generic buzzwords. Savings claims always say what they're compared to ("compared to buying each service separately").
 - Every offer post points people to groundwerxdigital.com/learn-more for full details (big on the graphic with an arrow, and in the caption). No drawn buttons.
@@ -90,7 +90,7 @@ The feed got too repetitive: too many template tip graphics on the same few topi
 - New looks 14 (classified ad), 15 (red-pen edit) and 16 (report card) are mockups in `looks/proposed/` (built by `templates/proposed_looks_dec20.py`). Don't use them in a batch until Tyler OKs them.
 
 ## Holiday deal, Dec 21, 2026 - Jan 1, 2027 (Tyler, Dec 20)
-- **Final holiday set (Tyler, Dec 21): `images/2026-12-holiday-v2/` (`templates/holiday_v2.py`).** Every post is focused on the deals. Holiday upfront prices: Website $450 (reg. $650, save $200) and Full Service $549 (reg. $795, save $246), both "over 30% off"; monthly prices unchanged ($97 / $297). Holiday Full Service is only $99 more upfront. People message us for the discount code. Ends Dec 31.
+- **Final holiday set (Tyler, Dec 21): `images/2026-12-holiday-v2/` (`templates/holiday_v2.py`).** Every post is focused on the deals. Holiday upfront prices: Website $450 (reg. $650, save $200) and Full Service $550 (reg. $800, save $250), both "over 30% off"; monthly prices unchanged ($97 / $297). Holiday Full Service is only $100 more upfront. People message us for the discount code. Ends Dec 31.
 - Holiday website deal: $450 instead of $650 (custom 10-15 page website, first month included, then $97/month), wholesome "our gift from the brothers" framing. The early drafts showed the full package at $300/month: WRONG, being redone with the Full Service Package pricing above. People get the $450 price by sending us a message for the discount code (Tyler, Dec 21). Deal ends Dec 31. Graphics: `images/2026-12-holiday/` (`templates/holiday_build.py`).
 - **The week of Dec 28 - Jan 1 is reserved for this holiday set.** The Dec 23 weekly batch must NOT plan or schedule anything for that week. If Tyler hasn't approved the set by then, ask him about it in the summary instead of filling the week.
 
