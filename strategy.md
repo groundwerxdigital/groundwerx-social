@@ -90,7 +90,7 @@ The feed got too repetitive: too many template tip graphics on the same few topi
 - New looks 14 (classified ad), 15 (red-pen edit) and 16 (report card) are mockups in `looks/proposed/` (built by `templates/proposed_looks_dec20.py`). Don't use them in a batch until Tyler OKs them.
 
 ## Holiday deal, Dec 21, 2026 - Jan 1, 2027 (Tyler, Dec 20)
-- Holiday website deal: $450 instead of $650 (custom 10-15 page website, first month included, then $97/month), wholesome "our gift from the brothers" framing. Full GroundWerx Package shown at $300/month, month to month. Graphics: `images/2026-12-holiday/` (`templates/holiday_build.py`).
+- Holiday website deal: $450 instead of $650 (custom 10-15 page website, first month included, then $97/month), wholesome "our gift from the brothers" framing. The early drafts showed the full package at $300/month: WRONG, being redone with the Full Service Package pricing above. People get the $450 price by sending us a message for the discount code (Tyler, Dec 21). Deal ends Dec 31. Graphics: `images/2026-12-holiday/` (`templates/holiday_build.py`).
 - **The week of Dec 28 - Jan 1 is reserved for this holiday set.** The Dec 23 weekly batch must NOT plan or schedule anything for that week. If Tyler hasn't approved the set by then, ask him about it in the summary instead of filling the week.
 
 ## Cadence and channels
