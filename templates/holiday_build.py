@@ -1,4 +1,4 @@
-"""Holiday posts, Dec 21, 2026 - Jan 1, 2027. Christmas set (pine/cranberry/cream) + New Year set (navy/gold).
+"""(SUPERSEDED by holiday_v2.py for pricing; kept for helpers.) Holiday posts, Dec 21, 2026 - Jan 1, 2027. Christmas set (pine/cranberry/cream) + New Year set (navy/gold).
 Deal: custom 10-15 page website $450 (regular $650), first month included, then $97/month. Ends DEAL_END.
 Full package: website build & maintenance, Google Business Profile optimization, automated review follow-up,
 missed-call text-back: $300/month, month to month (per Tyler, Dec 20).
@@ -196,4 +196,5 @@ async def main():
             png = TMP / (name[:-4] + ".png"); await page.screenshot(path=str(png))
             Image.open(png).convert("RGB").save(OUT / name, quality=86); print("wrote", name)
         await b.close()
-asyncio.run(main())
+if __name__ == "__main__":
+    asyncio.run(main())
