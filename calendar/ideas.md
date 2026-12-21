@@ -39,7 +39,7 @@ Fresh ideas for the weekly batch, per Tyler's Dec 20 direction: anyone who needs
 ## Wildcards
 28. Seasonal: New Year: "one thing to fix on your website in January." Spring cleaning for your website. Tax season for local shops.
 29. Referral program, freshened up (a new look, aimed at any business, not only contractors).
-30. Free online presence review, as a "comment REVIEW" post.
+30. Free online presence review: "send us your business name and we'll take a look."
 31. Google review posts (look 13), once consent comes in.
 
 ## Animated reels (Claude-made, ~1 every 2 weeks)

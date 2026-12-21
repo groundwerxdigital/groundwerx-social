@@ -64,7 +64,11 @@ The feed got too repetitive: too many template tip graphics on the same few topi
 - **Reels:** about 1 every 2 weeks, made by Claude as animations (no faces, no voiceover) using the groundwerx-reels skill. Tyler doesn't love animated reels, so keep them occasional and simple.
 - **Weekly mix (aim for):** 2 website posts, 1 post about us / how we work, 1 conversation post (question, poll-style or fill-in-the-blank, often text-only), 1 wildcard (another service, a real launch, an offer, or a seasonal post).
 - **Pull from `calendar/ideas.md`** (the idea bank). Mark ideas used. Add new ones as they come up.
-- Vary the CTA wording: "send us a message", "comment WEBSITE and we'll take a look", "tell us your business name below", "what would you add?", or no CTA at all on conversation posts.
+- **CTAs are message-first (Tyler, Dec 21).** People don't find commenting attractive, so the CTA is "send us a message" or "leave us a message" (wording can vary: "message us your business name and we'll take a look", etc.). No "comment X" CTAs on graphics or captions. Conversation posts can still ask a question to answer below, or have no CTA.
+- **Style v2 (Tyler, Dec 21): light, modern, showcase-first.** Mockups in `looks/proposed/v2_*` (`templates/proposed_style_v2.py`).
+  - **"Just launched" (v2_a): approved, Tyler loves it.** A real client site on a laptop over a soft backdrop in the client's colors, with the client name, town, a "just launched" pill and feature pills. Use it when a client site goes live (occasional, not weekly). Needs a real screenshot of the client's site and the client's OK. Never claim timelines in the pills.
+  - **"How your website gets built" (v2_c): OK to use.** Clean white step cards on warm off-white.
+  - **The offer bento (v2_b): rejected, looked weird.** Don't use it. The offer post gets redesigned once Tyler confirms the offer details (price, monthly fee, VSL link).
 - New looks 14 (classified ad), 15 (red-pen edit) and 16 (report card) are mockups in `looks/proposed/` (built by `templates/proposed_looks_dec20.py`). Don't use them in a batch until Tyler OKs them.
 
 ## Cadence and channels
