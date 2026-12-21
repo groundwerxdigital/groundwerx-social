@@ -24,12 +24,29 @@ Tyler's Claude and Cade's Claude both follow it. Change the strategy here, not i
 4. **Website builds**: fast, mobile-first, built to book calls.
    - **How a build works (Tyler, Nov 12):** after they sign up, we pull everything already online about them (Google profile, reviews, photos, old site) and build a mock-up. Then we get on a call to walk through it, fix anything we got wrong or missed, and they sign off before it goes live. It does NOT start with a discovery call or a questionnaire.
 
+## Pricing and packages (Tyler, Dec 21): use these exactly everywhere
+**Website Package: $650 upfront + $97/month.** Includes: custom, professionally designed website; mobile-friendly design; website hosting and maintenance; ongoing website support.
+Positioning: an affordable, professional website that makes your business look as good online as it is in person. For businesses that need a better website.
+
+**Full Service Package: $795 upfront + $297/month.** Everything in the Website Package, plus:
+- Missed Call Text Back: automatically respond to missed calls and help recover potential customers.
+- Review Automation: help generate more customer reviews and build your online reputation.
+- Google Business Profile Optimization: improve local search visibility and make it easier for customers to find you.
+Positioning: a complete online presence that helps local businesses get found, build trust, capture leads and turn more prospects into paying customers. For businesses that want their whole online presence working together.
+
+**Individual monthly prices:** website hosting & maintenance $97, missed call text back $97, review automation $97, Google Business Profile optimization $97 = $388/month if bought separately. Full Service Package = $297/month.
+
+**Key selling points (all verified math):** only $145 more upfront for Full Service than the Website Package; save $91/month by bundling all four; $1,092/year saved compared to buying each service separately; over 23% monthly savings (23.5%); no long-term contracts; work directly with the owners (Tyler and Cade).
+
+**Marketing rules:** present the Full Service Package as the best overall value. Lead with customer benefits, not technical features. ALWAYS separate one-time upfront costs from recurring monthly payments (never show a price without saying which it is, and always show the monthly fee next to the upfront price). Authentic, straightforward, professional. Audience: contractors, small businesses, local service businesses. No exaggerated promises, guaranteed results or generic buzzwords. Savings claims always say what they're compared to ("compared to buying each service separately").
+- Every offer post points people to groundwerxdigital.com/learn-more for full details (big on the graphic with an arrow, and in the caption). No drawn buttons.
+
 ## Offers
 - **Free online presence review (Tyler, Nov 12): this is the main offer now.** We look up their Google profile, reviews, website and social pages, then come back to them with the few fixes we think would move the needle most. It's not a sales pitch; the list is theirs to keep, with us or without us. CTA example: "send us a message with your business name and we'll take a look." Never promise what the fixes will do.
-- **Website offer (Tyler, Dec 21): $650 custom 10-15 page website, first month included, then $97/month (hosting, maintenance & ongoing support included). Checkout is online, no sales call.** Prices CAN be posted for this offer, always with the $97/month right next to the $650, and matching groundwerxdigital.com/learn-more exactly. Every offer post clearly points people to the Learn More page as the place for full details (what's included, sites we've built, checkout): put groundwerxdigital.com/learn-more big on the graphic with an arrow, and put the link in the caption. No drawn buttons. Best design so far: `images/offer/offer_1_invoice.jpg` (`templates/offer_creatives_dec21.py`).
+- **Website offer design:** best so far is `images/offer/offer_1_invoice.jpg` (`templates/offer_creatives_dec21.py`). Prices and wording follow "Pricing and packages" above.
 - **Free 15-minute consultation:** it still exists, but we rarely do it. Don't build posts around it and don't put it in every caption's sign-off. A plain "Tyler and Cade · (952) 333-8122 · groundwerxdigital.com" line is fine. (If it's ever mentioned, it's 15 minutes, not 20.)
 - **Referral program**: refer a business, get $100 cash; they get their first month free; existing clients can take a free month instead; unlimited referrals. Link: groundwerxdigital.com/referral
-- **Don't post other package prices.** Only the website offer above may show prices. Ignore the old FAQ tiers.
+- **Only post the prices in "Pricing and packages" above.** Ignore the old FAQ tiers.
 
 ## Why us
 - Two brothers run every account, start to finish. One point of contact.
