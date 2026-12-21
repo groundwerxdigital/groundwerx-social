@@ -10,9 +10,12 @@ Tyler's Claude and Cade's Claude both follow it. Change the strategy here, not i
 - Tagline: "Get Found Online"
 
 ## Who we're talking to
-- Primary: trades and contractors (roofers, HVAC, plumbers, electricians, landscapers, remodelers, etc.).
-- Also: realtors and other local pros.
-- They're busy, on job sites, and don't want another dashboard. They care about calls and booked jobs.
+- **Updated Dec 20 (Tyler): anyone who needs a website is now the main audience.** Any local or small business owner: cleaners, salons, contractors, electricians, realtors, landscapers, shops, coaches, and so on. It does NOT have to be contractor-based anymore. Trades are still welcome as examples, but at most 2 of the 5 weekly posts should be trade-specific. Rotate the example business types.
+- They're busy, they don't want another dashboard, and they care about people calling, messaging and booking.
+
+## Main pitch right now (Tyler, Dec 20)
+- **Website builds are the main pitch.** At least 2 of the 5 weekly posts are about websites (what makes a good one, what's wrong with theirs, how we build them, real sites we've launched).
+- Google profile, review automation and missed-call text-back are still fair game, but at most 1 post a week on each, and never the same angle as anything in the last 4 weeks.
 
 ## What we sell (talk about these)
 1. **Google Business Profile**: built out, optimized weekly, updates posted. (Local SEO and lead-gen ads are part of this and the website, not separate services.)
@@ -41,7 +44,8 @@ Tyler's Claude and Cade's Claude both follow it. Change the strategy here, not i
 - Don't name real competitors. Fake business names must be clearly generic.
 
 ## Content pillars (rotate)
-1. **Money you're losing**: missed calls, no reviews, invisible profile.
+(Dec 20: see "Keep it fresh" and "Main pitch right now" below. Websites lead; use these pillars as labels, and follow the weekly mix there.)
+1. **Money you're losing**: no website or a weak one, missed calls, no reviews, invisible profile.
 2. **Quick wins**: GBP tips, review tips, "check this today."
 3. **Proof**: client results, before/after (only real, approved results).
 4. **Behind GroundWerx**: the brothers, how we work.
@@ -52,6 +56,16 @@ Tyler's Claude and Cade's Claude both follow it. Change the strategy here, not i
    - The graphic names that founder (e.g. "Cade Maas, co-founder, GroundWerx Digital", corner tag "from cade"). The caption is in his voice, refers to the other brother by name ("that's what Tyler and I do"), and is signed "- Cade" or "- Tyler".
    - Every other pillar is written as GroundWerx ("we"), with no personal sign-off, so it doesn't read as another founder post.
    - Log the pillar as "From Tyler" or "From Cade" so the rotation can be tracked.
+
+## Keep it fresh (Tyler, Dec 20)
+The feed got too repetitive: too many template tip graphics on the same few topics (Google profile tips, missed calls), the same "send us a message" endings, the same look rotation. Reach on those dropped all fall. The posts that did best were real ones about us and our actual work (Tyler's quote card, the post about a site we built for a friend, the two-brothers post).
+- **No faces, no on-camera video. Ever.** Tyler and Cade don't want to be filmed. Don't suggest talking-head reels.
+- **Formats:** mostly static singles, carousels, real photos (screens, desks, launched sites; no faces needed) and text-only posts. Text posts can be up to 2 a week now (questions, fill-in-the-blanks, short opinions). Plain text posts get above-average engagement on Facebook.
+- **Reels:** about 1 every 2 weeks, made by Claude as animations (no faces, no voiceover) using the groundwerx-reels skill. Tyler doesn't love animated reels, so keep them occasional and simple.
+- **Weekly mix (aim for):** 2 website posts, 1 post about us / how we work, 1 conversation post (question, poll-style or fill-in-the-blank, often text-only), 1 wildcard (another service, a real launch, an offer, or a seasonal post).
+- **Pull from `calendar/ideas.md`** (the idea bank). Mark ideas used. Add new ones as they come up.
+- Vary the CTA wording: "send us a message", "comment WEBSITE and we'll take a look", "tell us your business name below", "what would you add?", or no CTA at all on conversation posts.
+- New looks 14 (classified ad), 15 (red-pen edit) and 16 (report card) are mockups in `looks/proposed/` (built by `templates/proposed_looks_dec20.py`). Don't use them in a batch until Tyler OKs them.
 
 ## Cadence and channels
 - 5 posts/week, weekdays only (no weekends). Metricool free plan = 20 posts/month.
