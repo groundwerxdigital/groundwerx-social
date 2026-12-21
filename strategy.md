@@ -26,9 +26,10 @@ Tyler's Claude and Cade's Claude both follow it. Change the strategy here, not i
 
 ## Offers
 - **Free online presence review (Tyler, Nov 12): this is the main offer now.** We look up their Google profile, reviews, website and social pages, then come back to them with the few fixes we think would move the needle most. It's not a sales pitch; the list is theirs to keep, with us or without us. CTA example: "send us a message with your business name and we'll take a look." Never promise what the fixes will do.
+- **Website offer (Tyler, Dec 21): $650 custom 10-15 page website, first month included, then $97/month (hosting, maintenance & ongoing support included). Checkout is online, no sales call.** Prices CAN be posted for this offer, always with the $97/month right next to the $650, and matching groundwerxdigital.com/learn-more exactly. Every offer post clearly points people to the Learn More page as the place for full details (what's included, sites we've built, checkout): put groundwerxdigital.com/learn-more big on the graphic with an arrow, and put the link in the caption. No drawn buttons. Best design so far: `images/offer/offer_1_invoice.jpg` (`templates/offer_creatives_dec21.py`).
 - **Free 15-minute consultation:** it still exists, but we rarely do it. Don't build posts around it and don't put it in every caption's sign-off. A plain "Tyler and Cade · (952) 333-8122 · groundwerxdigital.com" line is fine. (If it's ever mentioned, it's 15 minutes, not 20.)
 - **Referral program**: refer a business, get $100 cash; they get their first month free; existing clients can take a free month instead; unlimited referrals. Link: groundwerxdigital.com/referral
-- **Do not post package prices.** Packages are being reworked. Ignore the old FAQ tiers.
+- **Don't post other package prices.** Only the website offer above may show prices. Ignore the old FAQ tiers.
 
 ## Why us
 - Two brothers run every account, start to finish. One point of contact.
