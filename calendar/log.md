@@ -60,12 +60,20 @@ Owner = who ran it (Tyler or Cade). Check this and Metricool before planning so 
 | Wed Dec 16 | Behind GroundWerx | work order (look 2) | monthly work order: everything we handle; your part: run the jobs | images/2026-12-w3/p3_workorder_your_part.jpg | Tyler | scheduled 4:40pm (FB + IG); GBP text version scheduled 5:00pm |
 | Thu Dec 17 | Money you're losing | dark editorial (classic) | "the mailbox is full": they call the next number; missed-call text-back | images/2026-12-w3/p4_editorial_mailbox_full.jpg | Tyler | scheduled 10:40am (FB + IG) |
 | Fri Dec 18 | Offers | tear-off flyer (look 9) | ready for spring? free online presence review | images/2026-12-w3/p5_flyer_spring_review.jpg | Tyler | scheduled 11:50am (FB + IG) |
-| Mon Dec 21 | Money you're losing | split poster (look 6) | your newest review: 11 months ago (example); review request after every job | images/2026-12-w4/p1_split_newest_review.jpg | Tyler | scheduled 10:15am (FB + IG); GBP text version scheduled 10:35am |
-| Tue Dec 22 | Quick wins | giant-number carousel (5), cream (classic) | 3 numbers to know from 2026: calls, booked jobs, reviews earned; our monthly report | images/2026-12-w4/p2_numbers_1-5.jpg | Tyler | scheduled 12:10pm (FB + IG) |
-| Wed Dec 23 | Quick wins | blueprint (look 5) | show them who's coming: real photo of you + crew on website and Google profile, not stock | images/2026-12-w4/p3_blueprint_whos_coming.jpg | Tyler | scheduled 4:35pm (FB + IG); GBP text version scheduled 4:55pm |
-| Thu Dec 24 | Behind GroundWerx | receipt (look 3), gift receipt on gold | Christmas Eve: on your list for 2027? what we handle, 0 dashboards/homework, month to month | images/2026-12-w4/p4_receipt_gift.jpg | Tyler | scheduled 10:35am (FB + IG) |
-| Fri Dec 25 | Behind GroundWerx | text only | Merry Christmas: thanks to contractors on call and to our clients | none | Tyler | scheduled 11:20am (FB only) |
+| Mon Dec 21 | Offers (holiday deal) | holiday: pine + Tyler & Cade in Santa hats (AI-edited photo), Santa hat on price | Christmas gift: website $450 upfront (reg. $650) + $97/mo, message for code (replaced "newest review" Dec 20 per Tyler) | images/2026-12-holiday-v3/d1_mon_website_450.jpg | Tyler | scheduled 10:15am (FB + IG, IG AI label on); GBP text (newest review) still 10:35am |
+| Tue Dec 22 | Offers (holiday deal) | holiday: cream + lights + elves | the whole package, wrapped up: Full Service $550 upfront (reg. $800) + $297/mo | images/2026-12-holiday-v3/d2_tue_fullservice_550.jpg | Tyler | scheduled 12:10pm (FB + IG) |
+| Wed Dec 23 | Offers (holiday deal) | holiday carousel (5): Santa's list, side by side, $100 more, monthly math, claim yours (Tyler & Cade) | Website vs Full Service comparison, holiday prices | images/2026-12-holiday-v3/d3_wed_compare_1-5.jpg | Tyler | scheduled 4:35pm (FB + IG, IG AI label on); GBP text (show who's coming) still 4:55pm |
+| Thu Dec 24 | Behind GroundWerx / Offers | holiday: red, polaroid of Tyler & Cade in Santa hats + handwritten note | note from the brothers: thanks + over 30% off both packages | images/2026-12-holiday-v3/d4_thu_note_brothers.jpg | Tyler | scheduled 10:35am (FB + IG, IG AI label on) |
+| Fri Dec 25 | Behind GroundWerx | holiday card: pine + elves | Merry Christmas from Tyler and Cade (no pitch) | images/2026-12-holiday-v3/d5_fri_merry_christmas.jpg | Tyler | scheduled 11:20am (FB + IG) |
+| Mon Dec 28 | Offers (holiday deal) | holiday: pine, Dec 31 calendar, elves, hats on prices | there's still time: both deals | images/2026-12-holiday-v3/d6_mon_still_time.jpg | Tyler | scheduled 10:15am (FB + IG) |
+| Tue Dec 29 | Offers (holiday deal) | New Year: fireworks + champagne | New Year's resolution: stop doing your own marketing (Full Service $550) | images/2026-12-holiday-v3/d7_tue_resolution.jpg | Tyler | scheduled 12:10pm (FB + IG) |
+| Wed Dec 30 | Offers (holiday deal) | New Year: fireworks + confetti popper | Full Service by the numbers: save $250 upfront; $388 vs $297/mo | images/2026-12-holiday-v3/d8_wed_bundle_math.jpg | Tyler | scheduled 4:35pm (FB + IG) |
+| Thu Dec 31 | Offers (holiday deal) | New Year: fireworks + champagne | last day for holiday pricing (both deals) | images/2026-12-holiday-v3/d9_thu_last_day.jpg | Tyler | scheduled 10:35am (FB + IG) |
+| Fri Jan 1 | Behind GroundWerx | New Year card: fireworks + champagne | Happy New Year from Tyler and Cade (no pitch) | images/2026-12-holiday-v3/d10_fri_happy_new_year.jpg | Tyler | scheduled 11:20am (FB + IG) |
 
 Nov 12 (per Tyler): the "Free 15-minute call" sign-off was swapped for "Tyler and Cade · (952) 333-8122 · groundwerxdigital.com" on every Nov 16-20 caption, and "free 15-minute consultation" was removed from both GBP texts.
 
 Nov 28 (per Tyler): all five Nov 30-Dec 4 FB/IG captions shortened (shorter, simpler captions going forward; see strategy.md copy lessons).
+
+
+Dec 20 (per Tyler): the Dec 21-25 batch was replaced with the holiday deal set and the Dec 28-Jan 1 week was filled with New Year deal posts. Deal: Website $450 (reg. $650), Full Service $550 (reg. $800), ends Dec 31, claim by messaging for a discount code.
