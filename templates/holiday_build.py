@@ -59,6 +59,10 @@ def confetti(seed=7, n=70, cols=(GOLD2, GOLD, "#ffffff", "#f3e3b0")):
 def foot(cta="send us a message to claim it", url=True, c=CREAM, c2=GOLD2):
     u = f'<div style="display:flex;align-items:center;gap:14px;margin-top:10px"><svg width="34" height="34" viewBox="0 0 24 24"><path d="M4 12h14M13 6l6 6-6 6" fill="none" stroke="{c2}" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span style="font:700 36px In;letter-spacing:-.01em;color:{c2}">groundwerxdigital.com/learn-more</span></div>' if url else ""
     return f'<div style="position:absolute;left:80px;right:80px;bottom:150px"><div style="font:600 30px In;color:{c}">{cta}</div>{u}</div>'
+def strike(sz, c="#9fb5a8"):
+    return f'<span style="font:600 {sz}px In;color:{c};text-decoration:line-through;text-decoration-thickness:{max(3,sz//12)}px;text-decoration-color:{RED}">$650</span>'
+def save(bg=RED, c="#fff"):
+    return f'<span style="display:inline-block;background:{bg};color:{c};font:700 23px In;letter-spacing:.04em;padding:10px 18px;border-radius:999px;text-transform:uppercase;white-space:nowrap">save $200 &middot; over 30% off</span>'
 TERMS = f"custom 10&ndash;15 page website &middot; first month included, then $97/month &middot; ends {DEAL_END}"
 PKG = ["website build &amp; maintenance", "Google Business Profile optimization", "automated review follow-up", "missed-call text-back"]
 
@@ -72,7 +76,7 @@ P["h1_gift_450.jpg"] = pg(f"""{SNOW}
 <div class=lab style="color:{GOLD2}">our christmas gift</div>
 <div class=serif style="font-size:104px;color:{CREAM};margin-top:26px">a custom website for</div>
 <div class=h style="font-size:190px;color:{GOLD2};line-height:.8;margin-top:20px">$450</div>
-<div style="font:600 34px In;color:#9fb5a8;margin-top:22px">regularly <span style="text-decoration:line-through;text-decoration-thickness:4px;text-decoration-color:{RED}">$650</span></div></div>
+<div style="display:flex;align-items:center;gap:20px;margin-top:22px">{strike(52)}{save()}</div></div>
 <div style="position:absolute;left:640px;top:300px;width:250px;height:330px;transform:rotate(-6deg);transform-origin:50% 0">
 <svg style="position:absolute;left:115px;top:-120px" width="30" height="130"><path d="M15 0 C 5 40, 25 80, 15 130" stroke="{CREAM}" stroke-width="2.5" fill="none"/></svg>
 <div style="position:absolute;inset:0;background:{CREAM};clip-path:polygon(25% 0,75% 0,100% 16%,100% 100%,0 100%,0 16%);padding:80px 26px 20px;box-shadow:0 10px 30px rgba(0,0,0,.35)">
@@ -80,7 +84,7 @@ P["h1_gift_450.jpg"] = pg(f"""{SNOW}
 <div class=hand style="font-size:40px;color:#2a2a2a;line-height:1.15">To: local<br>businesses</div>
 <div class=hand style="font-size:40px;color:{RED};line-height:1.15;margin-top:18px">From:<br>Tyler &amp; Cade</div></div></div>
 <div style="position:absolute;left:80px;right:80px;top:720px;font:500 28px/1.45 In;color:#cfdcd3;right:200px">{TERMS}</div>
-<div style="position:absolute;left:80px;right:200px;top:830px;font:500 32px/1.45 In;color:{CREAM}">built for you, hosting and support handled, checked with you before it goes live.</div>
+<div style="position:absolute;left:80px;right:200px;top:830px;font:500 32px/1.45 In;color:{CREAM}">start 2027 with a website you&rsquo;re proud to share. built for you, hosting and support handled, checked with you before it goes live.</div>
 {foot()}""", f"radial-gradient(ellipse 900px 800px at 30% 30%,#22503d,{PINE} 55%,{PINE2})")
 
 # ---------- 2. Tue Dec 22: the whole package, wrapped up: $300/month (santa hat on the price) ----------
@@ -88,8 +92,9 @@ orn = lambda t, c: f'<div style="display:flex;align-items:center;gap:22px;margin
 P["h2_package_300.jpg"] = pg(f"""{lights(0)}
 <div style="position:absolute;left:80px;top:190px">
 <div class=lab style="color:{RED}">the whole package, wrapped up</div>
-<div class=serif style="font-size:96px;color:{PINE};margin-top:24px">everything handled<br>for one price.</div></div>
-<div style="position:absolute;left:80px;top:500px">{"".join(orn(t, c) for t, c in zip(PKG, [RED, PINE, GOLD, RED]))}</div>
+<div class=serif style="font-size:96px;color:{PINE};margin-top:24px">everything handled<br>for one price.</div>
+<div style="font:500 30px In;color:#3b3b3b;margin-top:20px">two brothers do it all. you just run your business.</div></div>
+<div style="position:absolute;left:80px;top:540px">{"".join(orn(t, c) for t, c in zip(PKG, [RED, PINE, GOLD, RED]))}</div>
 <div style="position:absolute;right:80px;top:930px;text-align:right">
 {hat(-34, -74, 130)}
 <div class=h style="font-size:150px;color:{PINE};line-height:.85">$300</div><div style="font:600 32px In;color:#4a4a4a;margin-top:8px">per month &middot; month to month</div></div>
@@ -103,19 +108,20 @@ P["h3_note_brothers.jpg"] = pg(f"""{SNOW}
 {hat(640, -60, 150, 12)}
 <div class=lab style="color:{RED}">a note from the brothers</div>
 <div class=serif style="font-size:78px;color:{PINE};margin-top:22px">merry christmas.</div>
-<div class=hand style="font-size:46px;line-height:1.25;color:#2a2a2a;margin-top:30px">Thank you to every business owner who trusted two brothers with their website this year. It means more than you know.<br><br>Our gift back: a custom website for $450 (normally $650) through {DEAL_END}.</div>
-<div class=hand style="font-size:60px;color:{RED};margin-top:24px">&ndash; Tyler &amp; Cade</div></div>
+<div class=hand style="font-size:46px;line-height:1.25;color:#2a2a2a;margin-top:30px">To every business owner who trusted two brothers with their website this year: thank you. It means more than you know.<br><br>And if a new website is on your list for 2027, we&rsquo;re paying it forward: $450 <s style="text-decoration-color:#A3242E">$650</s> through {DEAL_END}.</div>
+<div class=hand style="font-size:60px;color:{RED};margin-top:24px">&ndash; Tyler &amp; Cade</div>
+<div style="position:absolute;left:70px;right:70px;bottom:70px;border-top:2px dashed #d9cfb8;padding-top:30px;display:flex;align-items:center;gap:22px">{save()}<span style="font:600 26px In;color:{PINE};white-space:nowrap">message us to claim it</span></div></div>
 <div style="position:absolute;right:80px;bottom:88px;font:600 26px In;color:{GOLD2}">details: groundwerxdigital.com/learn-more</div>""",
 f"radial-gradient(ellipse 900px 800px at 50% 30%,#b8323c,{RED} 50%,#7d1a22)")
 
 # ---------- 4. Thu Dec 24: checking it twice (website checklist on a scroll-like list) ----------
-chk = ["works great on a phone", "shows your real work", "easy to call or message you", "hosting &amp; support handled", f"$450 through {DEAL_END}"]
+chk = ["works great on a phone", "shows your real work", "easy to call or message you", "hosting &amp; support handled", f"$450 <s style='text-decoration-color:#A3242E;color:#8a8a8a'>$650</s> through {DEAL_END}"]
 rows = "".join(f'<div style="display:flex;align-items:center;gap:22px;padding:16px 0;border-bottom:2px dashed #d9cfb8"><span class=hand style="font-size:54px;color:{RED};width:40px;line-height:.6">&#10003;</span><span class=hand style="font-size:{50 if i==4 else 44}px;color:{RED if i==4 else "#2a2a2a"}">{t}</span></div>' for i, t in enumerate(chk))
 P["h4_checking_twice.jpg"] = pg(f"""{SNOW}
 <div style="position:absolute;left:80px;top:90px"><div class=lab style="color:{GOLD2}">christmas eve</div>
 <div class=serif style="font-size:110px;color:{CREAM};margin-top:20px">checking it twice.</div></div>
 <div style="position:absolute;left:120px;right:120px;top:350px;background:{CREAM};border-radius:8px;padding:40px 54px 40px;transform:rotate(1.2deg);box-shadow:0 30px 60px rgba(0,0,0,.4)">
-<div class=lab style="color:{PINE}">your new website</div>{rows}</div>
+<div class=serif style="font-size:58px;color:{PINE}">your new website:</div>{rows}</div>
 {foot("custom 10&ndash;15 pages &middot; then $97/month &middot; message us to claim it")}""",
 f"radial-gradient(ellipse 900px 800px at 30% 30%,#22503d,{PINE} 55%,{PINE2})")
 
@@ -132,20 +138,24 @@ f"radial-gradient(ellipse 900px 800px at 50% 35%,#22503d,{PINE} 55%,{PINE2})")
 P["h6_still_time.jpg"] = pg(f"""{SNOW}
 <div style="position:absolute;left:80px;top:96px;width:520px"><div class=lab style="color:{GOLD2}">the holiday deal</div>
 <div class=serif style="font-size:104px;color:{CREAM};margin-top:24px">there&rsquo;s still time.</div>
-<div style="font:500 32px/1.45 In;color:#cfdcd3;margin-top:30px">a custom website for <b style="color:{GOLD2}">$450</b> <span style="text-decoration:line-through;text-decoration-color:{RED};text-decoration-thickness:3px">$650</span>, through {DEAL_END}.</div></div>
+<div style="font:500 30px In;color:#cfdcd3;margin-top:30px">a custom website for</div>
+<div style="display:flex;align-items:flex-end;gap:18px;margin-top:8px"><div class=h style="font-size:130px;color:{GOLD2};line-height:.82">$450</div>{strike(44)}</div>
+<div style="margin-top:20px">{save()}</div></div>
 <div style="position:absolute;left:640px;top:150px;width:340px;height:420px;background:#fff;border-radius:14px;box-shadow:0 30px 60px rgba(0,0,0,.45);overflow:hidden;transform:rotate(4deg)">
 <div style="height:110px;background:{RED};display:flex;align-items:center;justify-content:center;font:700 54px In;letter-spacing:.12em;color:#fff">DEC</div>
 <div class=h style="font-size:220px;color:#1d1d1d;text-align:center;margin-top:30px">31</div>
 <div style="position:absolute;left:0;right:0;top:110px;height:14px;background:repeating-linear-gradient(90deg,#fff 0 10px,#e6e6e6 10px 20px)"></div></div>
 {hat(830, 70, 140, 16)}
-<div style="position:absolute;left:80px;right:80px;top:700px;font:500 28px/1.45 In;color:#cfdcd3">{TERMS}</div>
+<div style="position:absolute;left:80px;right:80px;top:720px;font:500 28px/1.45 In;color:#cfdcd3">{TERMS}</div>
+<div style="position:absolute;left:80px;right:80px;top:820px;font:500 32px/1.45 In;color:{CREAM}">walk into the new year with a website that works as hard as you do.</div>
 {foot()}""", f"radial-gradient(ellipse 900px 800px at 30% 30%,#22503d,{PINE} 55%,{PINE2})")
 
 # ---------- 7. Tue Dec 29: new year, everything handled ($300/month) ----------
 P["h7_newyear_package.jpg"] = pg(f"""{confetti(3)}
-<div style="position:absolute;left:80px;top:96px"><div class=lab style="color:{GOLD2}">new year, new setup</div>
-<div class=serif style="font-size:110px;color:#fff;margin-top:24px">2027.<br><span style="color:{GOLD2}">everything handled.</span></div></div>
-<div style="position:absolute;left:80px;right:80px;top:520px">{"".join(f'<div style="display:flex;align-items:center;gap:22px;padding:20px 0;border-bottom:1.5px solid rgba(230,204,133,.3)"><span style="width:16px;height:16px;border-radius:50%;background:{GOLD2}"></span><span style="font:600 36px In;color:#fff">{t}</span></div>' for t in PKG)}</div>
+<div style="position:absolute;left:80px;top:96px"><div class=lab style="color:{GOLD2}">new year&rsquo;s resolution</div>
+<div class=serif style="font-size:104px;color:#fff;margin-top:24px">stop doing your<br><span style="color:{GOLD2}">own marketing.</span></div>
+<div style="font:500 30px In;color:#c9d1de;margin-top:22px">be ready before the busy season. we handle all of it:</div></div>
+<div style="position:absolute;left:80px;right:80px;top:540px">{"".join(f'<div style="display:flex;align-items:center;gap:22px;padding:18px 0;border-bottom:1.5px solid rgba(230,204,133,.3)"><span style="width:16px;height:16px;border-radius:50%;background:{GOLD2}"></span><span style="font:600 36px In;color:#fff">{t}</span></div>' for t in PKG)}</div>
 <div style="position:absolute;left:80px;top:930px;display:flex;align-items:flex-end;gap:24px">
 <div class=h style="font-size:140px;color:{GOLD2};line-height:.82">$300</div><div style="font:600 30px/1.35 In;color:#c9d1de">per month<br>month to month</div></div>
 <div style="position:absolute;right:80px;bottom:88px;font:600 28px In;color:#fff">send us a message to get started.</div>""",
@@ -156,12 +166,13 @@ ticks = "".join(f'<line x1="0" y1="-118" x2="0" y2="{-100 if i%3==0 else -108}" 
 P["h8_last_day.jpg"] = pg(f"""{confetti(9, 50)}
 <div style="position:absolute;left:80px;top:96px;width:560px"><div class=lab style="color:{GOLD2}">new year&rsquo;s eve</div>
 <div class=serif style="font-size:110px;color:#fff;margin-top:24px">last day for <span style="color:{GOLD2}">$450.</span></div>
-<div style="font:500 32px/1.45 In;color:#c9d1de;margin-top:28px">the holiday website deal ends at midnight. after that, it&rsquo;s back to $650.</div></div>
+<div style="display:flex;align-items:center;gap:20px;margin-top:22px">{strike(46, "#8f9bb0")}{save()}</div>
+<div style="font:500 30px/1.45 In;color:#c9d1de;margin-top:26px">walk into 2027 ready, with a website that works as hard as you do. the deal ends at midnight.</div></div>
 <svg style="position:absolute;left:660px;top:160px;filter:drop-shadow(0 30px 40px rgba(0,0,0,.5))" width="340" height="340" viewBox="-130 -130 260 260">
 <circle r="128" fill="{GOLD}"/><circle r="116" fill="#FBF7EE"/>{ticks}
 <line x1="0" y1="0" x2="0" y2="-70" stroke="#1d1d1d" stroke-width="9" stroke-linecap="round"/>
 <line x1="0" y1="0" x2="-8" y2="-98" stroke="#1d1d1d" stroke-width="5" stroke-linecap="round"/><circle r="8" fill="{RED}"/></svg>
-<div style="position:absolute;left:80px;right:80px;top:720px;font:500 28px/1.45 In;color:#c9d1de">custom 10&ndash;15 page website &middot; first month included, then $97/month</div>
+<div style="position:absolute;left:80px;right:80px;top:800px;font:500 28px/1.45 In;color:#c9d1de">custom 10&ndash;15 page website &middot; first month included, then $97/month</div>
 {foot("send us a message today to claim it", c="#fff")}""",
 f"radial-gradient(ellipse 900px 800px at 70% 20%,#1d3150,{NAVY} 60%,#080f1c)")
 
