@@ -82,7 +82,7 @@ def mini(name, p, r, best=False):
 <div class=lab style="color:{RED if best else '#6b6b6b'}">{name}</div>
 <div style="display:flex;align-items:flex-end;gap:14px;margin-top:58px">{price(p, 96, PINE, hat_dx=-30)}{was(r, 34, "#999")}</div>
 <div style="font:600 22px In;color:#666;margin-top:8px">upfront</div></div>"""
-P["d3_wed_compare_1.jpg"] = pg(f"""{cnt(1)}
+P["d3_wed_carousel_1.jpg"] = pg(f"""
 <div style="position:absolute;left:80px;top:150px;width:920px">
 <div class=lab style="color:{GOLD2}">santa&rsquo;s deal list</div>
 <div class=serif style="font-size:100px;color:{CREAM};margin-top:20px">two holiday deals.<br><span style="color:{GOLD2}">which one&rsquo;s on your list?</span></div></div>
@@ -101,14 +101,14 @@ def pkg_card(name, p, reg, monthly, items, who, best=False):
 <div style="font:700 32px In;color:#1d1d1d;margin-top:14px">+ ${monthly}/month</div>
 <div style="border-top:2px dashed #ddd3bd;margin:16px 0 6px"></div>{li}
 <div style="font:600 23px/1.35 In;color:#6b6b6b;margin-top:auto;padding-top:16px">{who}</div></div>"""
-P["d3_wed_compare_2.jpg"] = pg(f"""{cnt(2)}
+P["d3_wed_carousel_2.jpg"] = pg(f"""
 <div style="position:absolute;left:60px;right:60px;top:170px;height:880px;display:flex;gap:22px;align-items:stretch">
 {pkg_card("website package", 450, 650, 97, ["custom, professional website", "mobile-friendly design", "hosting &amp; maintenance", "ongoing support"], "for businesses that need a better website.")}
 {pkg_card("full service", 550, 800, 297, ["everything in Website, plus:", "missed call text back", "review automation", "Google Business Profile optimization"], "for businesses that want everything working together.", True)}</div>
 <div style="position:absolute;left:80px;right:80px;top:1085px;font:600 26px In;color:{CREAM}">holiday prices through {DEAL_END}. no long-term contracts.</div>""", BG("bg_cranberry"))
 
 row = lambda t, s: f'<div style="display:flex;gap:24px;align-items:flex-start;padding:30px 0;border-bottom:1.5px solid rgba(246,240,227,.2)"><div style="width:46px;height:46px;border-radius:50%;background:{GOLD2};color:{PINE};font:700 26px In;display:flex;align-items:center;justify-content:center;flex:none">+</div><div><div style="font:700 40px In;color:#fff">{t}</div><div style="font:400 28px/1.4 In;color:#cfdcd3;margin-top:6px">{s}</div></div></div>'
-P["d3_wed_compare_3.jpg"] = pg(f"""{cnt(3)}
+P["d3_wed_carousel_3.jpg"] = pg(f"""
 <div style="position:absolute;left:80px;right:80px;top:150px"><div class=lab style="color:{GOLD2}">this holiday</div>
 <div class=serif style="font-size:104px;color:{CREAM};margin-top:20px">only <span style="color:{GOLD2}">$100 more</span><br>upfront gets you:</div></div>
 <div style="position:absolute;left:80px;right:80px;top:470px">{"".join(row(t, s) for t, s in EXTRA)}</div>
@@ -116,7 +116,7 @@ P["d3_wed_compare_3.jpg"] = pg(f"""{cnt(3)}
 {img("elves.png", 700, 990, 300)}""", BG("bg_cranberry"))
 
 bar = lambda w, segs, col: f'<div style="display:flex;height:84px;width:{w}px;border-radius:14px;overflow:hidden;gap:4px">' + "".join(f'<div style="flex:1;background:{col};display:flex;align-items:center;justify-content:center;font:700 24px In;color:{PINE}">{s}</div>' for s in segs) + '</div>'
-P["d3_wed_compare_4.jpg"] = pg(f"""{cnt(4)}
+P["d3_wed_carousel_4.jpg"] = pg(f"""
 <div style="position:absolute;left:80px;right:80px;top:150px"><div class=lab style="color:{GOLD2}">the monthly math</div>
 <div class=serif style="font-size:100px;color:{CREAM};margin-top:20px">all four services.<br><span style="color:{GOLD2}">$91 less a month.</span></div></div>
 <div style="position:absolute;left:80px;right:80px;top:490px">
@@ -128,7 +128,7 @@ P["d3_wed_compare_4.jpg"] = pg(f"""{cnt(4)}
 <div style="font:700 36px In;color:{PINE}">you save $91 every month.</div>
 <div style="font:500 27px In;color:#444;margin-top:6px">that&rsquo;s $1,092 a year, over 23% off buying them separately.</div></div>""", BG("bg_cranberry"))
 
-P["d3_wed_compare_5.jpg"] = pg(f"""{cnt(5)}
+P["d3_wed_carousel_5.jpg"] = pg(f"""
 <div style="position:absolute;left:80px;width:480px;top:150px">
 <div class=lab style="color:{GOLD2}">only until {DEAL_END}</div>
 <div class=serif style="font-size:108px;color:{CREAM};margin-top:20px">ready to<br>claim<br>yours?</div>
