@@ -70,6 +70,11 @@ Owner = who ran it (Tyler or Cade). Check this and Metricool before planning so 
 | Wed Dec 30 | Offers (holiday deal) | New Year: confetti frame | Full Service by the numbers: save $250 upfront; $388 vs $297/mo | images/2026-12-holiday-v4/d8_wed_bundle_math.jpg | Tyler | scheduled 4:35pm (FB + IG) |
 | Thu Dec 31 | Offers (holiday deal) | New Year: fireworks + champagne | last day for holiday pricing (both deals) | images/2026-12-holiday-v4/d9_thu_last_day.jpg | Tyler | scheduled 10:35am (FB + IG) |
 | Fri Jan 1 | Behind GroundWerx | New Year card: art deco frame + champagne | Happy New Year from Tyler and Cade (no pitch) | images/2026-12-holiday-v4/d10_fri_happy_new_year.jpg | Tyler | scheduled 11:20am (FB + IG) |
+| Mon Jan 4 | Money you're losing (websites) | big chat bubbles carousel (7) (look 7) | 5 questions to ask before anyone builds your website: domain, leaving, contract, who to call, works on a phone | images/2027-01-w1/p1_questions_1-7.jpg | Tyler | scheduled 10:10am (FB + IG); GBP text version scheduled 10:30am |
+| Tue Jan 5 | Conversation | text only | be honest: when did you last update your website? (A-D) | none | Tyler | scheduled 12:05pm (FB only) |
+| Wed Jan 6 | Quick wins (websites) | laptop on a table (look 12, example site) | a website for a cleaning company: make it easy to book (what you clean, towns, book button) | images/2027-01-w1/p3_laptop_cleaning.jpg | Tyler | scheduled 4:40pm (FB + IG) |
+| Thu Jan 7 | Behind GroundWerx | split poster (look 6) | what we believe: being good at your job should be enough | images/2027-01-w1/p4_split_good_enough.jpg | Tyler | scheduled 10:40am (FB + IG); GBP text version scheduled 11:00am |
+| Fri Jan 8 | Money you're losing | iPhone lock screen (look 10, iphone3d) | with a client when it rings: missed-call text-back for a salon (example phone) | images/2027-01-w1/p5_lockscreen_salon.jpg | Tyler | scheduled 11:50am (FB + IG) |
 
 Nov 12 (per Tyler): the "Free 15-minute call" sign-off was swapped for "Tyler and Cade · (952) 333-8122 · groundwerxdigital.com" on every Nov 16-20 caption, and "free 15-minute consultation" was removed from both GBP texts.
 
